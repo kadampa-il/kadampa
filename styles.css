@@ -703,10 +703,9 @@ html { scroll-padding-top: 96px; }
 }
 
 /* Past events (landing page) */
-.section--past { padding-bottom: 0; }
-.section--past + .section { padding-top: 32px; }
+.section--past { padding-bottom: 64px; }
 @media (max-width: 640px) {
-  .section--past + .section { padding-top: 24px; }
+  .section--past { padding-bottom: 48px; }
 }
 .past-gallery { columns: 3 260px; column-gap: 16px; margin-top: 16px; }
 .past-gallery__item { margin: 0 0 16px; break-inside: avoid; }
