@@ -717,3 +717,5 @@ html { scroll-padding-top: 96px; }
   border-radius: var(--radius-md);
   box-shadow: 0 20px 48px rgba(156, 40, 42, 0.12);
 }
+.schedule-item__note { color: var(--saffron-text); }
+.poster-tall--photo { border-radius: var(--radius-md); }
